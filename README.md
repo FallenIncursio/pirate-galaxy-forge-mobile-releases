@@ -6,6 +6,10 @@ Forge Mobile bringt Pirate Galaxy auf Android. Du spielst direkt auf dem Handy u
 
 Die APK ist noch nicht öffentlich verfügbar. Wenn sie erscheint, findest du sie unter [Releases](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases).
 
+| Startmenü | Flug über Axiom |
+| --- | --- |
+| [![Startmenü von Forge Mobile](images/login.png)](images/login.png) | [![Flug über Axiom mit Pfeilsteuerung und Systemleiste](images/gameplay.png)](images/gameplay.png) |
+
 ## Steuerung
 
 | Aktion | So geht’s |
