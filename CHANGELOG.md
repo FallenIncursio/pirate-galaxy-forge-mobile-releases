@@ -4,13 +4,10 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.209
+## 0.1.0-alpha.210
 
-- Eine Anmeldung kann auch weiterlaufen, wenn das Handy das Konto nicht dauerhaft speichern kann. Die Diagnose zeigt den letzten Anmeldeschritt und einen technischen Fehlercode.
-- Der Totenkopf zeigt den Piratenmodus. Vor einem Wechsel siehst du die Bedingungen und bestätigst die Änderung.
-- Tippe unten auf die Erfahrungsleiste für Rang und Fortschritt. Der Scanner zeigt mehr Details zum Ziel.
-- Die Missionsliste warnt vor Konflikten mit dem Piratenmodus. Bei gesperrten Landungen wird der Grund angezeigt.
-- Überarbeitete Flug- und Gefechtseffekte sowie bessere Rückmeldung beim Sammeln und Retten.
-- Neue Zugänge zu Rangliste, Hilfe und Neuigkeiten. Verbesserungen für Staffel, Chat und Hangar.
+- Der Spielstart zeigt getrennt an, ob das Pilotenprofil geprüft oder der Zugang zum Spielserver angefragt wird.
+- Bei einer Zeitüberschreitung oder einer leeren Antwort kann die App die Profilabfrage einmal wiederholen. Nach einem Verbindungsabbruch kannst du dich neu verbinden.
+- Die Diagnose zeigt den betroffenen Schritt, die Dauer bis zum Fehler und ob der Server gewechselt oder die Abfrage wiederholt wurde.
 
-SHA-256 der APK · `58a7cdcad4d82ab06ca545994189955cf7d96cbb759b9eea617e839e4e6c72a1`
+SHA-256 der APK · `908e73da50c3ccefaf30e2b1797ec3e04ee213ccffa7e2b7e0230c5aaf5be5b4`
