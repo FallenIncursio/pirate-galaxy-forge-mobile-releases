@@ -1,30 +1,33 @@
 # Pirate Galaxy Forge Mobile
 
-Forge Mobile bringt Pirate Galaxy auf Android. Du spielst direkt auf dem Handy und steuerst dein Schiff per Touch.
+Spiele Pirate Galaxy auf Android mit Touchsteuerung, anpassbarer Kamera und ausgewählten Funktionen von Forge Enhanced.
 
-**0.1.0-alpha.166 · In Entwicklung**
+**[Android-APK herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases/download/v0.1.0-alpha.166/ForgeMobile-0.1.0-alpha.166-arm64-v8a-x86_64.apk)** · 0.1.0-alpha.166 · [Release](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases/tag/v0.1.0-alpha.166)
 
-Die APK ist noch nicht öffentlich verfügbar. Wenn sie erscheint, findest du sie unter [Releases](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases).
+Android 8 oder neuer · ein ARM64- oder x86_64-Gerät · Internetverbindung erforderlich
 
 | Startmenü | Flug über Axiom |
 | --- | --- |
-| [![Startmenü von Forge Mobile](images/login.png)](images/login.png) | [![Flug über Axiom mit Pfeilsteuerung und Systemleiste](images/gameplay.png)](images/gameplay.png) |
+| ![Anmeldung und Pilotenauswahl](images/login.png) | ![Schiff und Touchsteuerung auf Axiom](images/gameplay.png) |
 
-## Steuerung
+## Losfliegen
 
-| Aktion | So geht’s |
-| --- | --- |
-| Fliegen | Tippe auf den Boden oder halte links einen Richtungspfeil gedrückt. Zum Lenken streichst du über das Pfeilfeld. |
-| Kamera | Ziehe mit einem Finger zum Drehen. Mit zwei Fingern zoomst du. |
-| Autofeuer | Tippe zweimal auf denselben feindlichen NPC. Ein weiterer Doppeltipp oder ein Tipp auf den Blaster beendet das Autofeuer. |
-| Hangar | Tippe im Orbit auf die Raumstation, wenn der Hangar verfügbar ist. |
+1. Öffne die APK und bestätige die Installation in Android.
+2. Melde dich an und wähle deinen Piloten.
+3. Tippe auf den Boden oder halte die Richtungstasten links zum Fliegen. Ziehe zum Drehen der Kamera und zoome mit zwei Fingern.
+4. Tippe zweimal auf denselben feindlichen NPC, um das Autofeuer ein- oder auszuschalten. Im Kampf wechselt das HUD von Blau zu Rot.
 
-Unter **Anzeige & Ton → HUD & Leiste** kannst du die Pfeiltasten und den Doppeltipp einzeln ausschalten.
+Forge sucht vor der Anmeldung nach Updates. Wähle **Aktualisieren** oder **Später**. Über **Gerät & Build** kannst du jederzeit erneut prüfen.
 
-## Voraussetzungen
+[Forge für Windows und macOS](https://github.com/FallenIncursio/pirate-galaxy-forge-releases) · [Änderungen](CHANGELOG.md) · [Lizenzen](THIRD-PARTY-NOTICES.md)
 
-Android 8 oder neuer, ARM64 oder x86_64 und eine Internetverbindung. Die App wurde auf einem Huawei P30 Pro getestet.
+<details>
+<summary>Datenschutz und Hilfe</summary>
 
-[Änderungen](CHANGELOG.md) · [Forge für Windows und macOS](https://github.com/FallenIncursio/pirate-galaxy-forge-releases)
+Die Updateprüfung ruft Versionsdaten von GitHub ab. Dabei sieht GitHub deine IP-Adresse. Mit **Konto vergessen** entfernst du deine gespeicherte Anmeldung. Nenne bei Problemen die App-Version, das Gerätemodell und die Android-Version. Teile keine Zugangsdaten.
 
-*Forge Mobile ist ein inoffizielles Community-Projekt.*
+Die Aufnahmen zeigen 0.1.0-alpha.166 auf dem Huawei P30 Pro.
+
+</details>
+
+*Inoffizielles Community-Projekt in der Alpha-Phase.*
