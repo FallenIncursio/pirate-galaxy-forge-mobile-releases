@@ -4,10 +4,13 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.211
+## 0.1.0-alpha.236
 
-- Die Profilprüfung verwendet auf neueren Android-Versionen eine kompatible Verarbeitung des Pilotennamensstatus.
-- Bei einer nicht lesbaren Profilantwort zeigt die App den Fehler sofort an und vermeidet eine unnötige zweite Wartezeit.
-- Die lokale Diagnose unterscheidet fehlende, nicht zugeordnete und fehlerhafte Profilantworten für beide Versuche.
+- Booster zeigen Laufzeiten und Sperren. Ein unaufdringlicher Hinweis informiert im Spiel über neue Versionen.
+- Ziel und Staffel erhalten bei vielen Schiffen Vorrang für die Darstellung. Flug, Treffer, Drohnen, Schatten und Reflexionen wurden überarbeitet.
+- Im Hangar lassen sich zuletzt gesehene Ausrüstungen vergleichen. Lautstärken für Musik, eigene Effekte und andere Schiffe sind getrennt regelbar.
+- Neue Piloten lassen sich auf freigegebenen Spielservern mit Namen und Porträt anlegen.
+- Die Sirius-Karte markiert eigene Landungen. Die Dropstatistik zeigt Stundenwerte und lässt sich lokal als CSV speichern.
+- Die Staffel hebt gefährdete Piloten hervor. Missionsverlauf, Kanalübersicht und Gefechtsberichte zeigen mehr Details.
 
-SHA-256 der APK · `395b0b18196a3cbcdb3e5fc403c66a9d7e065b5e34590d475573d3a4f7cc7594`
+SHA-256 der APK · `296dbea9be02323590d5670b6eadc893a5bcb5a453a956574242fd3b22634167`
