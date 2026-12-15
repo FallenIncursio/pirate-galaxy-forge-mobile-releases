@@ -2,7 +2,7 @@
 
 Spiele Pirate Galaxy auf Android mit Touchsteuerung, anpassbarer Kamera und ausgewählten Funktionen von Forge Enhanced.
 
-**[Android-APK herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases/download/v0.1.0-alpha.332/ForgeMobile-0.1.0-alpha.332-arm64-v8a-x86_64.apk)** · 0.1.0-alpha.332 · [Release](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases/tag/v0.1.0-alpha.332)
+**[Android-APK herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases/download/v0.1.0-alpha.364/ForgeMobile-0.1.0-alpha.364-arm64-v8a-x86_64.apk)** · 0.1.0-alpha.364 · [Release](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases/tag/v0.1.0-alpha.364)
 
 Android 8 oder neuer · ein ARM64- oder x86_64-Gerät · Internetverbindung erforderlich
 
@@ -31,3 +31,16 @@ Die Aufnahmen zeigen 0.1.0-alpha.166 auf dem Huawei P30 Pro.
 </details>
 
 *Inoffizielles Community-Projekt in der Alpha-Phase.*
+
+## Hilfe
+
+Öffne **Hilfe · Updates** im Startmenü oder **Diagnose & Hilfe** im Flugmenü.
+
+- **UPD** – Verbindung prüfen und die Suche unter **Versionen** wiederholen. Bei einer fehlgeschlagenen Signaturprüfung die Installation abbrechen.
+- **INS** – Speicherplatz und Android-Freigabe prüfen. Bei einem beschädigten Download unter **Wiederherstellung** erneut laden.
+- **AUTH** – Anmeldeschritt kontrollieren und erneut verbinden. Bei einer abgelehnten Spielversion zuerst nach einem Update suchen.
+- **SCN** oder **APP** – Beim nächsten Start reduzierte Grafik ausprobieren. Im Flug unter **Messung** eine kurze Aufnahme starten.
+
+Die automatische Prüfung erfolgt beim Start sowie im Flug erstmals nach einer Minute und danach alle 30 Minuten. Unter **Versionen** lässt sich die Prüfung im Spiel abschalten. Die Installation erfolgt im Hauptmenü mit Android-Bestätigung.
+
+Öffne vor dem Teilen die **Vorschau**. JSON und ZIP bleiben lokal, bis du sie selbst weitergibst. Teile keine Passwörter oder Anmeldecodes.
