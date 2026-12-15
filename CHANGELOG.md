@@ -4,13 +4,11 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.236
+## 0.1.0-alpha.268
 
-- Booster zeigen Laufzeiten und Sperren. Ein unaufdringlicher Hinweis informiert im Spiel über neue Versionen.
-- Ziel und Staffel erhalten bei vielen Schiffen Vorrang für die Darstellung. Flug, Treffer, Drohnen, Schatten und Reflexionen wurden überarbeitet.
-- Im Hangar lassen sich zuletzt gesehene Ausrüstungen vergleichen. Lautstärken für Musik, eigene Effekte und andere Schiffe sind getrennt regelbar.
-- Neue Piloten lassen sich auf freigegebenen Spielservern mit Namen und Porträt anlegen.
-- Die Sirius-Karte markiert eigene Landungen. Die Dropstatistik zeigt Stundenwerte und lässt sich lokal als CSV speichern.
-- Die Staffel hebt gefährdete Piloten hervor. Missionsverlauf, Kanalübersicht und Gefechtsberichte zeigen mehr Details.
+- Gebietsnamen, Rettungskapsel und die sichtbare Begleitdrohne wurden korrigiert.
+- Die Sternenkarte zeigt Umlaufbahnen und Anflug. Erkundung und Hypersprung zeigen vor der Bestätigung die Kosten.
+- Für Planeten mit mehreren Gebieten gibt es eine Landeauswahl. Je nach Freigabe ist die Landung bei der Staffelleitung oder am Eroberungsschiff möglich.
+- Neue Reiseaktionen für die Sirius-Singularität und Herausforderungen. Leuchteffekte auf der Oberfläche wurden überarbeitet.
 
-SHA-256 der APK · `296dbea9be02323590d5670b6eadc893a5bcb5a453a956574242fd3b22634167`
+SHA-256 der APK · `a5edd7c43fb03273933828eef1f4479c928b4f1c382801f07d5c73b3aaf4df1a`

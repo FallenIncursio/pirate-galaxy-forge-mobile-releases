@@ -2,7 +2,7 @@
 
 Spiele Pirate Galaxy auf Android mit Touchsteuerung, anpassbarer Kamera und ausgewählten Funktionen von Forge Enhanced.
 
-**[Android-APK herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases/download/v0.1.0-alpha.236/ForgeMobile-0.1.0-alpha.236-arm64-v8a-x86_64.apk)** · 0.1.0-alpha.236 · [Release](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases/tag/v0.1.0-alpha.236)
+**[Android-APK herunterladen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases/download/v0.1.0-alpha.268/ForgeMobile-0.1.0-alpha.268-arm64-v8a-x86_64.apk)** · 0.1.0-alpha.268 · [Release](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases/tag/v0.1.0-alpha.268)
 
 Android 8 oder neuer · ein ARM64- oder x86_64-Gerät · Internetverbindung erforderlich
 
