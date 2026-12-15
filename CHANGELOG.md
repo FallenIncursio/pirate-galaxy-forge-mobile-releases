@@ -4,11 +4,10 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.268
+## 0.1.0-alpha.300
 
-- Gebietsnamen, Rettungskapsel und die sichtbare Begleitdrohne wurden korrigiert.
-- Die Sternenkarte zeigt Umlaufbahnen und Anflug. Erkundung und Hypersprung zeigen vor der Bestätigung die Kosten.
-- Für Planeten mit mehreren Gebieten gibt es eine Landeauswahl. Je nach Freigabe ist die Landung bei der Staffelleitung oder am Eroberungsschiff möglich.
-- Neue Reiseaktionen für die Sirius-Singularität und Herausforderungen. Leuchteffekte auf der Oberfläche wurden überarbeitet.
+- Bei einer freien Standardlandung reicht ein Tipp. Zusätzliche Landeziele erscheinen abhängig vom Gebiet und der Freigabe.
+- Die Sternenkarte, Fluganzeige und Kampfeffekte wurden überarbeitet.
+- Anzeige und Steuerung lassen sich auf dem Gerät anpassen.
 
-SHA-256 der APK · `a5edd7c43fb03273933828eef1f4479c928b4f1c382801f07d5c73b3aaf4df1a`
+SHA-256 der APK · `ecba3d7033f0dcca713125678aaca4a6a3cecab54eb5ab686d36018a871d519b`
