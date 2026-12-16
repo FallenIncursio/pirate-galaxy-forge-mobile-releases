@@ -4,13 +4,18 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.428
+## 0.1.0-alpha.429
 
-- Besiegte Gegner verschwinden ohne Rettungskapsel. Farbige Markierungen zeigen kürzliche Angriffe auf dein Schiff.
-- Tippe einen Kryonitfund an, um in Sammelreichweite zu fliegen. Den Sammler aktivierst du selbst.
-- Die Kamera bietet mehr Überblick. Neue Flugbewegungen begleiten die Landung und den Start in den Orbit.
+- Nach der Pilotenanmeldung meldet Forge den Clienttyp Android mit einer wechselnden pseudonymen Pilotenkennung. Die Meldung endet bei Abmeldung oder Verbindungsabbruch.
+- Die Diagnose läuft unabhängig vom Spiel. Bei einer Störung verbindet sie sich mit wachsendem Abstand erneut.
 
-SHA-256 der APK · `91e85a1b07f05e17bf1073390cdcec624f14d49783419b8777295a7fd093ed9f`
+SHA-256 der APK · `e8d12bb49c5fc6f82eae4120d41b972766613f95dce8821591c90287a1bd6a7c`
+
+## 0.1.0-alpha.428 · 2026-12-16
+
+• Besiegte Gegner verschwinden ohne Rettungskapsel. Farbige Markierungen zeigen kürzliche Angriffe auf dein Schiff.
+• Tippe einen Kryonitfund an, um in Sammelreichweite zu fliegen. Den Sammler aktivierst du selbst.
+• Die Kamera bietet mehr Überblick. Neue Flugbewegungen begleiten die Landung und den Start in den Orbit.
 
 ## 0.1.0-alpha.364 · 2026-12-15
 
