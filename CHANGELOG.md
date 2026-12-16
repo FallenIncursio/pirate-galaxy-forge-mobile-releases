@@ -4,12 +4,18 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.429
+## 0.1.0-alpha.469
 
-- Nach der Pilotenanmeldung meldet Forge den Clienttyp Android mit einer wechselnden pseudonymen Pilotenkennung. Die Meldung endet bei Abmeldung oder Verbindungsabbruch.
-- Die Diagnose läuft unabhängig vom Spiel. Bei einer Störung verbindet sie sich mit wachsendem Abstand erneut.
+- Die Flugsteuerung hält den Kurs auch am Rand des Steuerfelds. Per Doppeltipp fliegst du zu einem Fund und setzt den Sammler einmal ein.
+- Die Sternenkarte zeigt auch unbekannte Sirius-Planeten. Reisen, Systeme und Reichweite lassen sich für die Bedienung mit zwei Daumen anpassen.
+- Überarbeitete Anzeige für Baupläne, Effekte und Orbit. Die Anmeldung hilft bei der Wahl von Kontoname und Anbieter.
 
-SHA-256 der APK · `e8d12bb49c5fc6f82eae4120d41b972766613f95dce8821591c90287a1bd6a7c`
+SHA-256 der APK · `84cc5fa09ee003b35c0ee8934e43577f4a6ff259da16c592c1d0435568ec7942`
+
+## 0.1.0-alpha.429 · 2026-12-16
+
+• Nach der Pilotenanmeldung meldet Forge den Clienttyp Android mit einer wechselnden pseudonymen Pilotenkennung. Die Meldung endet bei Abmeldung oder Verbindungsabbruch.
+• Die Diagnose läuft unabhängig vom Spiel. Bei einer Störung verbindet sie sich mit wachsendem Abstand erneut.
 
 ## 0.1.0-alpha.428 · 2026-12-16
 
