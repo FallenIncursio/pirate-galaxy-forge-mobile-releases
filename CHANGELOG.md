@@ -4,13 +4,19 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.364
+## 0.1.0-alpha.428
 
-- Unter Hilfe findest du die letzte Fehlermeldung auch nach einem Neustart. Du kannst einen bereinigten Bericht prüfen und lokal speichern.
-- Die Diagnose im Spiel zeichnet Bildzeiten und Speicher auf. Mit „Fehler markieren“ sicherst du auch die letzten Sekunden.
-- Updates zeigen Versionsverlauf, Speicherbedarf und Downloadstatus. Die automatische Suche im Spiel lässt sich abschalten.
+- Besiegte Gegner verschwinden ohne Rettungskapsel. Farbige Markierungen zeigen kürzliche Angriffe auf dein Schiff.
+- Tippe einen Kryonitfund an, um in Sammelreichweite zu fliegen. Den Sammler aktivierst du selbst.
+- Die Kamera bietet mehr Überblick. Neue Flugbewegungen begleiten die Landung und den Start in den Orbit.
 
-SHA-256 der APK · `354c2006fb1977d2cc282360f13159c1479c3d86213b68895a83c67a2d1e1c8b`
+SHA-256 der APK · `91e85a1b07f05e17bf1073390cdcec624f14d49783419b8777295a7fd093ed9f`
+
+## 0.1.0-alpha.364 · 2026-12-15
+
+• Unter Hilfe findest du die letzte Fehlermeldung auch nach einem Neustart. Du kannst einen bereinigten Bericht prüfen und lokal speichern.
+• Die Diagnose im Spiel zeichnet Bildzeiten und Speicher auf. Mit „Fehler markieren“ sicherst du auch die letzten Sekunden.
+• Updates zeigen Versionsverlauf, Speicherbedarf und Downloadstatus. Die automatische Suche im Spiel lässt sich abschalten.
 
 ## 0.1.0-alpha.332 · 2026-12-15
 
