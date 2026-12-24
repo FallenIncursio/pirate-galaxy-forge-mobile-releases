@@ -4,13 +4,19 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.469
+## 0.1.0-alpha.517
 
-- Die Flugsteuerung hält den Kurs auch am Rand des Steuerfelds. Per Doppeltipp fliegst du zu einem Fund und setzt den Sammler einmal ein.
-- Die Sternenkarte zeigt auch unbekannte Sirius-Planeten. Reisen, Systeme und Reichweite lassen sich für die Bedienung mit zwei Daumen anpassen.
-- Überarbeitete Anzeige für Baupläne, Effekte und Orbit. Die Anmeldung hilft bei der Wahl von Kontoname und Anbieter.
+- Seltene Baupläne sind am goldenen Stern zu erkennen. Gefundene Teile und Voraussetzungen zum Entschlüsseln sind leichter zu prüfen.
+- Die Karte zeigt verfügbare Staffel-, Freundes- und Clanpositionen. Die Arena schützt Spielernamen im Einzelkampf.
+- Überarbeitete Flugsteuerung, Kampfmarkierungen und Missionsaktionen. Bei fehlendem Gelände hilft ein Nahbereichsradar.
 
-SHA-256 der APK · `84cc5fa09ee003b35c0ee8934e43577f4a6ff259da16c592c1d0435568ec7942`
+SHA-256 der APK · `3f902ce4d5d3db6cd8f5c3f0d99e717423576eaec333020728c9204debafa99f`
+
+## 0.1.0-alpha.469 · 2026-12-16
+
+• Die Flugsteuerung hält den Kurs auch am Rand des Steuerfelds. Per Doppeltipp fliegst du zu einem Fund und setzt den Sammler einmal ein.
+• Die Sternenkarte zeigt auch unbekannte Sirius-Planeten. Reisen, Systeme und Reichweite lassen sich für die Bedienung mit zwei Daumen anpassen.
+• Überarbeitete Anzeige für Baupläne, Effekte und Orbit. Die Anmeldung hilft bei der Wahl von Kontoname und Anbieter.
 
 ## 0.1.0-alpha.429 · 2026-12-16
 
