@@ -4,13 +4,19 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.517
+## 0.1.0-alpha.533
 
-- Seltene Baupläne sind am goldenen Stern zu erkennen. Gefundene Teile und Voraussetzungen zum Entschlüsseln sind leichter zu prüfen.
-- Die Karte zeigt verfügbare Staffel-, Freundes- und Clanpositionen. Die Arena schützt Spielernamen im Einzelkampf.
-- Überarbeitete Flugsteuerung, Kampfmarkierungen und Missionsaktionen. Bei fehlendem Gelände hilft ein Nahbereichsradar.
+- Android 8.0 und 8.1 können die erste Spielantwort wieder lesen.
+- Unter Hilfe · Updates lässt sich die Verbindung bis zum Anmeldedienst ohne Konto prüfen. Bei Problemen zeigt Forge den betroffenen Schritt und einen Fehlercode.
+- Antwortet der erste Spielserver vor der Anmeldung nicht, versucht Forge einmal einen anderen verfügbaren Server.
 
-SHA-256 der APK · `3f902ce4d5d3db6cd8f5c3f0d99e717423576eaec333020728c9204debafa99f`
+SHA-256 der APK · `451a155d382b8755c2932302918a150a6c447fb0a8670c7c0efff544f1ed43bf`
+
+## 0.1.0-alpha.517 · 2026-12-24
+
+• Seltene Baupläne sind am goldenen Stern zu erkennen. Gefundene Teile und Voraussetzungen zum Entschlüsseln sind leichter zu prüfen.
+• Die Karte zeigt verfügbare Staffel-, Freundes- und Clanpositionen. Die Arena schützt Spielernamen im Einzelkampf.
+• Überarbeitete Flugsteuerung, Kampfmarkierungen und Missionsaktionen. Bei fehlendem Gelände hilft ein Nahbereichsradar.
 
 ## 0.1.0-alpha.469 · 2026-12-16
 
