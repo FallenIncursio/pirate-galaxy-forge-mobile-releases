@@ -4,13 +4,19 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.533
+## 0.1.0-alpha.545
 
-- Android 8.0 und 8.1 können die erste Spielantwort wieder lesen.
-- Unter Hilfe · Updates lässt sich die Verbindung bis zum Anmeldedienst ohne Konto prüfen. Bei Problemen zeigt Forge den betroffenen Schritt und einen Fehlercode.
-- Antwortet der erste Spielserver vor der Anmeldung nicht, versucht Forge einmal einen anderen verfügbaren Server.
+- Unter Hilfe und Versionen siehst du die installierte, heruntergeladene und angebotene Version getrennt.
+- Nach einer Unterbrechung kannst du das Update fortsetzen. Bereits geladene Pakete werden erneut geprüft.
+- Falls die Installation stockt, kannst du das geprüfte Paket direkt mit dem Android-Installer öffnen. Die Diagnose zeigt den letzten Schritt und die Fehlerursache.
 
-SHA-256 der APK · `451a155d382b8755c2932302918a150a6c447fb0a8670c7c0efff544f1ed43bf`
+SHA-256 der APK · `6e67c3fce59025681938a374a67575094fbfaface411fe77ea91f0d1b9f4078e`
+
+## 0.1.0-alpha.533 · 2026-12-24
+
+• Android 8.0 und 8.1 können die erste Spielantwort wieder lesen.
+• Unter Hilfe · Updates lässt sich die Verbindung bis zum Anmeldedienst ohne Konto prüfen. Bei Problemen zeigt Forge den betroffenen Schritt und einen Fehlercode.
+• Antwortet der erste Spielserver vor der Anmeldung nicht, versucht Forge einmal einen anderen verfügbaren Server.
 
 ## 0.1.0-alpha.517 · 2026-12-24
 
