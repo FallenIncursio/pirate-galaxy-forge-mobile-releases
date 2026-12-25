@@ -4,13 +4,19 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.577
+## 0.1.0-alpha.641
 
-- Die Sirius-Karte trennt die eigene Reise vom Versetzen des Sprungschiffs. Clanrechte und Ziel werden vor dem Sprung erneut geprüft.
-- Funde zeigen Name und Teilefortschritt getrennt. Bei dicht liegender Beute kannst du den Fund auswählen und gezielt einsammeln.
-- Die Rettung zeigt freie Versuche und Sperrzeiten. Chatnachrichten bleiben bis zu 30 Minuten sichtbar. Hüllenwerte gehören zur Staffel.
+- Bei der Rettung schließt sich die Warteansicht nach der Rückkehr. Die Zielliste zeigt aktuelle Entfernungen und beim Anflug siehst du Hindernisse.
+- Der Zielscanner zeigt mögliche Baupläne. In der Fundübersicht kannst du deine Abschüsse und die zugeordneten Funde vergleichen.
+- Die Bossleiste lässt sich aufklappen. Du kannst Fähigkeiten lesen, ohne das Ziel zu wechseln.
 
-SHA-256 der APK · `c0937b181bac1f92833a33f8a629d87858840c4ca43a344665f2d9fa744b8019`
+SHA-256 der APK · `2765635b7b5b2c03e2ea2c949a0591c64bf71d84ca22f5834acaebdb8e7fd40d`
+
+## 0.1.0-alpha.577 · 2026-12-25
+
+• Die Sirius-Karte trennt die eigene Reise vom Versetzen des Sprungschiffs. Clanrechte und Ziel werden vor dem Sprung erneut geprüft.
+• Funde zeigen Name und Teilefortschritt getrennt. Bei dicht liegender Beute kannst du den Fund auswählen und gezielt einsammeln.
+• Die Rettung zeigt freie Versuche und Sperrzeiten. Chatnachrichten bleiben bis zu 30 Minuten sichtbar. Hüllenwerte gehören zur Staffel.
 
 ## 0.1.0-alpha.545 · 2026-12-25
 
