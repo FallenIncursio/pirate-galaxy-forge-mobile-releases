@@ -4,13 +4,19 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.545
+## 0.1.0-alpha.577
 
-- Unter Hilfe und Versionen siehst du die installierte, heruntergeladene und angebotene Version getrennt.
-- Nach einer Unterbrechung kannst du das Update fortsetzen. Bereits geladene Pakete werden erneut geprüft.
-- Falls die Installation stockt, kannst du das geprüfte Paket direkt mit dem Android-Installer öffnen. Die Diagnose zeigt den letzten Schritt und die Fehlerursache.
+- Die Sirius-Karte trennt die eigene Reise vom Versetzen des Sprungschiffs. Clanrechte und Ziel werden vor dem Sprung erneut geprüft.
+- Funde zeigen Name und Teilefortschritt getrennt. Bei dicht liegender Beute kannst du den Fund auswählen und gezielt einsammeln.
+- Die Rettung zeigt freie Versuche und Sperrzeiten. Chatnachrichten bleiben bis zu 30 Minuten sichtbar. Hüllenwerte gehören zur Staffel.
 
-SHA-256 der APK · `6e67c3fce59025681938a374a67575094fbfaface411fe77ea91f0d1b9f4078e`
+SHA-256 der APK · `c0937b181bac1f92833a33f8a629d87858840c4ca43a344665f2d9fa744b8019`
+
+## 0.1.0-alpha.545 · 2026-12-25
+
+• Unter Hilfe und Versionen siehst du die installierte, heruntergeladene und angebotene Version getrennt.
+• Nach einer Unterbrechung kannst du das Update fortsetzen. Bereits geladene Pakete werden erneut geprüft.
+• Falls die Installation stockt, kannst du das geprüfte Paket direkt mit dem Android-Installer öffnen. Die Diagnose zeigt den letzten Schritt und die Fehlerursache.
 
 ## 0.1.0-alpha.533 · 2026-12-24
 
