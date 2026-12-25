@@ -4,13 +4,19 @@
 
 [Alle veröffentlichten Versionen](https://github.com/FallenIncursio/pirate-galaxy-forge-mobile-releases/releases)
 
-## 0.1.0-alpha.641
+## 0.1.0-alpha.665
 
-- Bei der Rettung schließt sich die Warteansicht nach der Rückkehr. Die Zielliste zeigt aktuelle Entfernungen und beim Anflug siehst du Hindernisse.
-- Der Zielscanner zeigt mögliche Baupläne. In der Fundübersicht kannst du deine Abschüsse und die zugeordneten Funde vergleichen.
-- Die Bossleiste lässt sich aufklappen. Du kannst Fähigkeiten lesen, ohne das Ziel zu wechseln.
+- Die CQ-Karten sind jetzt auch auf Iga und zehn weiteren Zielen verfügbar. Die Minikarten und Hindernisse stammen aus den jeweiligen Originaldaten.
+- Vor der Landung erhältst du einen Hinweis, wenn die Karte fehlt oder die Zuordnung unklar ist. Der Rückflug in den Orbit bleibt verfügbar.
+- Beim Wechsel der Oberfläche werden Gelände und Flugwege neu geprüft. Die lokale Diagnose zeigt, welcher Ladeschritt aussteht.
 
-SHA-256 der APK · `2765635b7b5b2c03e2ea2c949a0591c64bf71d84ca22f5834acaebdb8e7fd40d`
+SHA-256 der APK · `bef0f0380323f12777ae7427faf7b067a03b6a3648fb8f239c11274800a20459`
+
+## 0.1.0-alpha.641 · 2026-12-25
+
+• Bei der Rettung schließt sich die Warteansicht nach der Rückkehr. Die Zielliste zeigt aktuelle Entfernungen und beim Anflug siehst du Hindernisse.
+• Der Zielscanner zeigt mögliche Baupläne. In der Fundübersicht kannst du deine Abschüsse und die zugeordneten Funde vergleichen.
+• Die Bossleiste lässt sich aufklappen. Du kannst Fähigkeiten lesen, ohne das Ziel zu wechseln.
 
 ## 0.1.0-alpha.577 · 2026-12-25
 
